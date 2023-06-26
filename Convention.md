@@ -76,7 +76,7 @@ format | 설명 | emoji code
 - main 브랜치 push 제한
   - Require a pull request before merging, Require approvals
 
-### [미확정] Branch merge convention
+### [미확정] Branch merge 전략
 - main 브랜치에 반영시 (develop 혹은 hotfix 브랜치 → main 브랜치로 반영시)
     - ****Create a merge commit****
 - develop 브랜치에 반영시 (feat 혹은 fix 브랜치 → develop)
