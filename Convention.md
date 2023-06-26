@@ -72,7 +72,7 @@ format | 설명 | emoji code
 - 이슈번호
     - 해당 작업과 관련된 이슈 번호를 #뒤에 작성
 
-#### Branch merge convention
+### Branch merge convention
 이슈 작성 후 `merge`시 `--squash` 옵션을 붙여서 커밋 갯수를 줄여주세요.
 
 ## Code Convention
