@@ -72,8 +72,17 @@ format | 설명 | emoji code
 - 이슈번호
     - 해당 작업과 관련된 이슈 번호를 #뒤에 작성
 
-### Branch merge convention
-이슈 작성 후 `merge`시 `--squash` 옵션을 붙여서 커밋 갯수를 줄여주세요.
+### Branch protection rule
+- main 브랜치 push 제한
+  - Require a pull request before merging, Require approvals
+
+### [미확정] Branch merge convention
+- main 브랜치에 반영시 (develop 혹은 hotfix 브랜치 → main 브랜치로 반영시)
+    - ****Create a merge commit****
+- develop 브랜치에 반영시 (feat 혹은 fix 브랜치 → develop)
+    - **Squash and merge**
+- feat fix 등 **개인 브랜치로 반영시 (**develop → feat 혹은 fix 브랜치)
+    - ****Rebase and merge****
 
 ## Code Convention
 Google TypeScript Style Guide
